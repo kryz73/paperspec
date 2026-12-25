@@ -1,0 +1,11 @@
+[project]
+name = "paperspec"
+version = "0.1.0"
+description = "Academic API Resolver, Citation Lineage & Superseded-By Radar, and Grounded Gemini Intelligence Cards"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+pythonpath = ["."]
